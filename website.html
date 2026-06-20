@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DANNYNET WIFI | Fast & Reliable Internet</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            background:#0f172a;
+            color:white;
+        }
+
+        header{
+            position:fixed;
+            width:100%;
+            top:0;
+            z-index:1000;
+            background:rgba(15,23,42,.95);
+            backdrop-filter:blur(10px);
+        }
+
+        nav{
+            max-width:1200px;
+            margin:auto;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:20px;
+        }
+
+        .logo{
+            font-size:30px;
+            font-weight:700;
+            color:#38bdf8;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+            gap:30px;
+        }
+
+        nav a{
+            text-decoration:none;
+            color:white;
+            transition:.3s;
+        }
+
+        nav a:hover{
+            color:#38bdf8;
+        }
+
+        .hero{
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            padding:20px;
+            background:
+                    linear-gradient(rgba(15,23,42,.8),rgba(15,23,42,.9)),
+                    url('https://images.unsplash.com/photo-1520869562399-e772f042f422?auto=format&fit=crop&w=1600&q=80');
+            background-size:cover;
+            background-position:center;
+        }
+
+        .hero-content h1{
+            font-size:4rem;
+            margin-bottom:20px;
+        }
+
+        .hero-content span{
+            color:#38bdf8;
+        }
+
+        .hero-content p{
+            font-size:1.2rem;
+            max-width:700px;
+            margin:auto;
+        }
+
+        .buttons{
+            margin-top:30px;
+        }
+
+        .btn{
+            display:inline-block;
+            padding:15px 35px;
+            border-radius:50px;
+            text-decoration:none;
+            margin:10px;
+            transition:.3s;
+            font-weight:600;
+        }
+
+        .primary{
+            background:#38bdf8;
+            color:#000;
+        }
+
+        .secondary{
+            border:2px solid #38bdf8;
+            color:#38bdf8;
+        }
+
+        .btn:hover{
+            transform:translateY(-3px);
+        }
+
+        .section{
+            padding:100px 20px;
+        }
+
+        .container{
+            max-width:1200px;
+            margin:auto;
+        }
+
+        .title{
+            text-align:center;
+            margin-bottom:60px;
+        }
+
+        .title h2{
+            font-size:2.5rem;
+            color:#38bdf8;
+        }
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:25px;
+        }
+
+        .card{
+            background:#1e293b;
+            padding:30px;
+            border-radius:20px;
+            transition:.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+        }
+
+        .card h3{
+            margin-bottom:15px;
+            color:#38bdf8;
+        }
+
+        .pricing{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+            gap:30px;
+        }
+
+        .plan{
+            background:#1e293b;
+            border-radius:20px;
+            padding:40px;
+            text-align:center;
+        }
+
+        .price{
+            font-size:3rem;
+            color:#38bdf8;
+            margin:20px 0;
+        }
+
+        .plan ul{
+            list-style:none;
+            margin-bottom:30px;
+        }
+
+        .plan li{
+            padding:10px;
+        }
+
+        .contact{
+            text-align:center;
+        }
+
+        .whatsapp{
+            display:inline-block;
+            background:#25d366;
+            color:white;
+            padding:15px 30px;
+            border-radius:50px;
+            text-decoration:none;
+            margin-top:20px;
+        }
+
+        footer{
+            text-align:center;
+            padding:30px;
+            background:#020617;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <div class="logo">DANNYNET WIFI</div>
+
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Welcome to <span>DANNYNET WIFI</span></h1>
+
+        <p>
+            Fast, Reliable and Affordable Internet Solutions.
+            Connecting Homes, Businesses and Communities with
+            High-Speed Wi-Fi.
+        </p>
+
+        <div class="buttons">
+            <a href="#packages" class="btn primary">View Packages</a>
+            <a href="#contact" class="btn secondary">Contact Us</a>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="services">
+    <div class="container">
+
+        <div class="title">
+            <h2>Our Services</h2>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>High Speed Wi-Fi</h3>
+                <p>Reliable internet access with excellent uptime.</p>
+            </div>
+
+            <div class="card">
+                <h3>Hotspot Solutions</h3>
+                <p>Professional MikroTik hotspot setup and management.</p>
+            </div>
+
+            <div class="card">
+                <h3>Business Internet</h3>
+                <p>Dedicated connectivity for offices and organizations.</p>
+            </div>
+
+            <div class="card">
+                <h3>24/7 Support</h3>
+                <p>Always available to assist our customers.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="section" id="packages">
+    <div class="container">
+
+        <div class="title">
+            <h2>Internet Packages</h2>
+        </div>
+
+        <div class="pricing">
+
+            <div class="plan">
+                <h3>Daily Plan</h3>
+                <div class="price">KES 40</div>
+                <ul>
+                    <li>Unlimited Access</li>
+                    <li>Fast Browsing</li>
+                    <li>Instant Activation</li>
+                </ul>
+                <a href="#" class="btn primary">Buy Now</a>
+            </div>
+
+            <div class="plan">
+                <h3>Weekly Plan</h3>
+                <div class="price">KES 200</div>
+                <ul>
+                    <li>Higher Speed</li>
+                    <li>7 Days Access</li>
+                    <li>Priority Support</li>
+                </ul>
+                <a href="#" class="btn primary">Buy Now</a>
+            </div>
+
+            <div class="plan">
+                <h3>Monthly Plan</h3>
+                <div class="price">KES 1000</div>
+                <ul>
+                    <li>Best Value</li>
+                    <li>Premium Speed</li>
+                    <li>24/7 Support</li>
+                </ul>
+                <a href="#" class="btn primary">Buy Now</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="section contact" id="contact">
+    <div class="container">
+
+        <div class="title">
+            <h2>Contact DANNYNET</h2>
+        </div>
+
+        <p>Get connected today and enjoy fast internet.</p>
+
+        <a href="https://wa.me/254713012518" class="whatsapp">
+            Chat on WhatsApp
+        </a>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 DANNYNET. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
